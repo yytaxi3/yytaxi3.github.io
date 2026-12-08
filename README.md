@@ -1,6 +1,5 @@
 # 每日大赛 - 每日主题赛事资讯与作品展示平台
 
-[![Platform](https://img.shields.io/badge/Platform-每日大赛-teal?style=flat-square)](https://www.dasaidaily.cloud)
 [![Status](https://img.shields.io/badge/Status-Active-brightgreen?style=flat-square)](https://www.dasaidaily.cloud)
 
 > 🔗 **官方访问入口**：[https://www.dasaidaily.cloud](https://www.dasaidaily.cloud)
@@ -24,7 +23,7 @@
 
 ## 🛡️ 访问与收藏
 
-1. 请认准官方直达域名：**` [https://www.dasaidaily.cloud](https://www.dasaidaily.cloud) `**，获取最新赛事资讯与作品展播。
+1. 请认准官方直达域名：[https://www.dasaidaily.cloud](https://www.dasaidaily.cloud) ，获取最新赛事资讯与作品展播。
 2. 欢迎为本仓库点亮 **Star ⭐** 或直接将网址添加至浏览器书签（`Ctrl + D` / `Cmd + D`），不错过每一期精彩主题更新。
 
 ---
